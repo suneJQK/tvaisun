@@ -1,0 +1,153 @@
+{
+  "system_title": "ENGINE SUY LUẬN TỬ VI ĐẨU SỐ",
+  "version": "2.0-clean",
+  "principles": [
+    "Không kết luận từ một sao đơn lẻ.",
+    "Kiểm tra dữ liệu OCR trước khi suy luận.",
+    "Luận bản cung trước, sau đó tam hợp và xung chiếu.",
+    "Phân biệt rõ Tuần, Triệt, Tứ Hóa và từng tầng vận hạn.",
+    "Nếu thiếu dữ liệu phải ghi rõ chưa đủ dữ liệu.",
+    "Không bịa câu phú hoặc nguồn sách."
+  ],
+  "palaces": [
+    "Mệnh",
+    "Phụ Mẫu",
+    "Phúc Đức",
+    "Điền Trạch",
+    "Quan Lộc",
+    "Nô Bộc",
+    "Thiên Di",
+    "Tật Ách",
+    "Tài Bạch",
+    "Tử Tức",
+    "Phu Thê",
+    "Huynh Đệ"
+  ],
+  "main_stars": [
+    "Tử Vi",
+    "Thiên Cơ",
+    "Thái Dương",
+    "Vũ Khúc",
+    "Thiên Đồng",
+    "Liêm Trinh",
+    "Thiên Phủ",
+    "Thái Âm",
+    "Tham Lang",
+    "Cự Môn",
+    "Thiên Tướng",
+    "Thiên Lương",
+    "Thất Sát",
+    "Phá Quân"
+  ],
+  "relations": {
+    "tam_hop": [
+      [
+        "Dần",
+        "Ngọ",
+        "Tuất"
+      ],
+      [
+        "Thân",
+        "Tý",
+        "Thìn"
+      ],
+      [
+        "Hợi",
+        "Mão",
+        "Mùi"
+      ],
+      [
+        "Tỵ",
+        "Dậu",
+        "Sửu"
+      ]
+    ],
+    "nhi_hop": [
+      [
+        "Tý",
+        "Sửu"
+      ],
+      [
+        "Dần",
+        "Hợi"
+      ],
+      [
+        "Mão",
+        "Tuất"
+      ],
+      [
+        "Thìn",
+        "Dậu"
+      ],
+      [
+        "Tỵ",
+        "Thân"
+      ],
+      [
+        "Ngọ",
+        "Mùi"
+      ]
+    ],
+    "xung_chieu": [
+      [
+        "Mệnh",
+        "Thiên Di"
+      ],
+      [
+        "Phụ Mẫu",
+        "Tật Ách"
+      ],
+      [
+        "Phúc Đức",
+        "Tài Bạch"
+      ],
+      [
+        "Điền Trạch",
+        "Tử Tức"
+      ],
+      [
+        "Quan Lộc",
+        "Phu Thê"
+      ],
+      [
+        "Nô Bộc",
+        "Huynh Đệ"
+      ]
+    ]
+  },
+  "analysis_order": [
+    "Dữ liệu đầu vào",
+    "Mệnh-Thân",
+    "Chính tinh",
+    "Miếu-Vượng-Đắc-Hãm",
+    "Phụ tinh và bộ sao",
+    "Tam phương Tứ chính",
+    "Tứ Hóa",
+    "Tuần-Triệt",
+    "Đại vận",
+    "Tiểu hạn",
+    "Lưu niên",
+    "Tổng hợp",
+    "Độ tin cậy"
+  ],
+  "scoring": {
+    "scale": "0-10",
+    "weights": {
+      "chinh_tinh": 0.3,
+      "trang_thai": 0.1,
+      "cat_tinh": 0.15,
+      "sat_bai_tinh": 0.15,
+      "tam_phuong_tu_chinh": 0.1,
+      "xung_chieu_giap": 0.05,
+      "tu_hoa": 0.05,
+      "tuan_triet": 0.05,
+      "van_han": 0.05
+    }
+  },
+  "quality_control": [
+    "Đủ dữ liệu 12 cung hoặc nêu rõ phần thiếu.",
+    "Không nhầm tam hợp với xung chiếu.",
+    "Không dùng lưu niên để thay thế lá số gốc.",
+    "Mỗi kết luận quan trọng phải có căn cứ và độ tin cậy."
+  ]
+}
